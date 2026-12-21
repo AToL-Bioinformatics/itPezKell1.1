@@ -1,0 +1,116 @@
+{
+  "assembly_version": 1,
+  "dataset_id": "itPezKell1",
+  "scientific_name": "Pezothrips kellyanus",
+  "taxon_id": 1291283,
+  "busco_odb10_dataset_name": "insecta",
+  "busco_odb12_dataset_name": "insecta",
+  "ncbi_class": "Insecta",
+  "hic_motif": "GATC,GANTC,CTNAG,TTAA",
+  "mitochondrial_genetic_code_id": 5,
+  "mitohifi_reference_species": "Frankliniella occidentalis",
+  "oatk_hmm_name": "insecta",
+  "augustus_dataset_name": "tiberius_model_cfg:insecta.yaml",
+  "genetic_code_id": 1,
+  "assembly_id": "97b3fb41-10bb-49b8-9341-7c42474c32b7",
+  "read_files": [
+    {
+      "name": "bpa-ipm-pacbio-hifi-606801-m84118_260703_061728_s3",
+      "data_type": "PACBIO_SMRT",
+      "base_url": "https://downloads-qcif.bioplatforms.com/bpa/ipm_staging/pacbio-hifi/BPAOPS-2137/20260703_IPM_BRF_m84118_260703_061728_s3/",
+      "single_end": [
+        {
+          "url": "https://data.bioplatforms.com/dataset/bpa-ipm-pacbio-hifi-606801-m84118_260703_061728_s3/resource/c56192753eaee421a0aaad24ad2941ae/download/606801_IPM_BRF_m84118_260703_061728_s3.hifi_reads.fastq.gz",
+          "md5sum": "c56192753eaee421a0aaad24ad2941ae"
+        }
+      ]
+    },
+    {
+      "name": "bpa-ipm-pacbio-hifi-606801-m84118_260729_022400_s3",
+      "data_type": "PACBIO_SMRT",
+      "base_url": "https://downloads-qcif.bioplatforms.com/bpa/ipm_staging/pacbio-hifi/BPAOPS-2172/20260729_IPM_BRF_m84118_260729_022400_s3/",
+      "single_end": [
+        {
+          "url": "https://data.bioplatforms.com/dataset/bpa-ipm-pacbio-hifi-606801-m84118_260729_022400_s3/resource/052d0e309e0dcd2b3fd1fcf4d1f23371/download/606801_IPM_BRF_m84118_260729_022400_s3.hifi_reads.fastq.gz",
+          "md5sum": "052d0e309e0dcd2b3fd1fcf4d1f23371"
+        }
+      ]
+    },
+    {
+      "name": "bpa-ipm-illumina-shortread-606805-22jlwylt1",
+      "data_type": "Hi-C",
+      "base_url": "https://downloads-qcif.bioplatforms.com/bpa/ipm_staging/illumina-shortread/BPAOPS-2123/20260627_BRF_WO24043_1_22JLWYLT1/",
+      "r1": [
+        {
+          "url": "https://data.bioplatforms.com/dataset/bpa-ipm-illumina-shortread-606805-22jlwylt1/resource/4fd17d00e5d117832595602e192a586c/download/606805_IPM_BRF_22JLWYLT1_ATTAGGAG-AACTGCAA_S13_L002_R1_001.fastq.gz",
+          "md5sum": "4fd17d00e5d117832595602e192a586c",
+          "lane_number": "L002"
+        }
+      ],
+      "r2": [
+        {
+          "url": "https://data.bioplatforms.com/dataset/bpa-ipm-illumina-shortread-606805-22jlwylt1/resource/2847ee5814e381e93b34149cd7485325/download/606805_IPM_BRF_22JLWYLT1_ATTAGGAG-AACTGCAA_S13_L002_R2_001.fastq.gz",
+          "md5sum": "2847ee5814e381e93b34149cd7485325",
+          "lane_number": "L002"
+        }
+      ]
+    },
+    {
+      "name": "bpa-ipm-illumina-shortread-606804-22jlwylt1",
+      "data_type": "Hi-C",
+      "base_url": "https://downloads-qcif.bioplatforms.com/bpa/ipm_staging/illumina-shortread/BPAOPS-2123/20260627_BRF_WO24043_1_22JLWYLT1/",
+      "r1": [
+        {
+          "url": "https://data.bioplatforms.com/dataset/bpa-ipm-illumina-shortread-606804-22jlwylt1/resource/cf073d5fbf074f0d0dd3b3606e822e21/download/606804_IPM_BRF_22JLWYLT1_AACTGCAA-TCAGCTCA_S12_L002_R1_001.fastq.gz",
+          "md5sum": "cf073d5fbf074f0d0dd3b3606e822e21",
+          "lane_number": "L002"
+        }
+      ],
+      "r2": [
+        {
+          "url": "https://data.bioplatforms.com/dataset/bpa-ipm-illumina-shortread-606804-22jlwylt1/resource/52ff0210548edfd05042634b2f526628/download/606804_IPM_BRF_22JLWYLT1_AACTGCAA-TCAGCTCA_S12_L002_R2_001.fastq.gz",
+          "md5sum": "52ff0210548edfd05042634b2f526628",
+          "lane_number": "L002"
+        }
+      ]
+    },
+    {
+      "name": "bpa-ipm-illumina-shortread-606803-22jlwylt1",
+      "data_type": "Hi-C",
+      "base_url": "https://downloads-qcif.bioplatforms.com/bpa/ipm_staging/illumina-shortread/BPAOPS-2123/20260627_BRF_WO24043_1_22JLWYLT1/",
+      "r1": [
+        {
+          "url": "https://data.bioplatforms.com/dataset/bpa-ipm-illumina-shortread-606803-22jlwylt1/resource/05d09085990ec7017e3f89521e31a417/download/606803_IPM_BRF_22JLWYLT1_TCAGCTCA-TATGCCGC_S11_L002_R1_001.fastq.gz",
+          "md5sum": "05d09085990ec7017e3f89521e31a417",
+          "lane_number": "L002"
+        }
+      ],
+      "r2": [
+        {
+          "url": "https://data.bioplatforms.com/dataset/bpa-ipm-illumina-shortread-606803-22jlwylt1/resource/ae2c264b2e315643c7cb0c6c0d30ac84/download/606803_IPM_BRF_22JLWYLT1_TCAGCTCA-TATGCCGC_S11_L002_R2_001.fastq.gz",
+          "md5sum": "ae2c264b2e315643c7cb0c6c0d30ac84",
+          "lane_number": "L002"
+        }
+      ]
+    },
+    {
+      "name": "bpa-ipm-illumina-shortread-606802-22jlwylt1",
+      "data_type": "Hi-C",
+      "base_url": "https://downloads-qcif.bioplatforms.com/bpa/ipm_staging/illumina-shortread/BPAOPS-2123/20260627_BRF_WO24043_1_22JLWYLT1/",
+      "r1": [
+        {
+          "url": "https://data.bioplatforms.com/dataset/bpa-ipm-illumina-shortread-606802-22jlwylt1/resource/6e7ea42592fe052716bc1dcc9bde2c0a/download/606802_IPM_BRF_22JLWYLT1_TATGCCGC-ATTCCGTG_S10_L002_R1_001.fastq.gz",
+          "md5sum": "6e7ea42592fe052716bc1dcc9bde2c0a",
+          "lane_number": "L002"
+        }
+      ],
+      "r2": [
+        {
+          "url": "https://data.bioplatforms.com/dataset/bpa-ipm-illumina-shortread-606802-22jlwylt1/resource/b6a7ae6d7e50bd141edc8cb909d611bc/download/606802_IPM_BRF_22JLWYLT1_TATGCCGC-ATTCCGTG_S10_L002_R2_001.fastq.gz",
+          "md5sum": "b6a7ae6d7e50bd141edc8cb909d611bc",
+          "lane_number": "L002"
+        }
+      ]
+    }
+  ]
+}

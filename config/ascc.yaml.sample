@@ -1,0 +1,9 @@
+reads_path:
+  - ${PWD}/results/qc/reads/PACBIO_SMRT/bpa-ipm-pacbio-hifi-606801-m84118_260703_061728_s3.fastq.gz
+  - ${PWD}/results/qc/reads/PACBIO_SMRT/bpa-ipm-pacbio-hifi-606801-m84118_260729_022400_s3.fastq.gz
+reads_type: "hifi"
+reads_layout: "SINGLE"
+sample_id: "itPezKell1"
+scientific_name: "Pezothrips kellyanus"
+busco_lineages: "insecta_odb10"
+taxid: 1291283
